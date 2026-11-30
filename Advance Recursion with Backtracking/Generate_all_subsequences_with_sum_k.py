@@ -1,9 +1,9 @@
 
     
-nums = [5, 9, 4]
+nums = [4, 8, 4]
 result = []
 total = 0
-target = 9
+target = 8
 
 def printSubSuquence(index, subseq, total):
     if total == target:
