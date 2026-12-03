@@ -10,7 +10,7 @@ def solve(index, subset):
         
         
 index = 0 
-digits = "48"
+digits = "47"
 result = []
 char_map = {
     "2": "abc",
