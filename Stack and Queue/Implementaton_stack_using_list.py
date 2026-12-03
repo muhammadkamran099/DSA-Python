@@ -15,11 +15,8 @@ class Stack:
         if not self.items:
             return None
         return self.items[-1]
-
-
-
-
-
+    def size(self):
+        return len(self.items)
 
 s = Stack()
 
@@ -28,11 +25,11 @@ s.push(3)
 s.push(2)
 s.push(1)
 
-print(s.item)
+print(s.items)
 
 print(s.pop())
 print(s.pop())
 
-print(s.item)
+print(s.items)
 print(s.peek())
 print(s.size())
