@@ -1,5 +1,6 @@
 def lengthOfLongestSubstring(s):
     my_dict = {}
+    s = s.lower()
     n = len(s)
     left = 0
     right = 0
@@ -12,3 +13,6 @@ def lengthOfLongestSubstring(s):
         right += 1
     return maxi
 
+s = "ABHHFDKHGUINI"
+
+print(lengthOfLongestSubstring(s))
