@@ -13,6 +13,6 @@ def lengthOfLongestSubstring(s):
         right += 1
     return maxi
 
-s = "ABHHFDKHI"
+s = "ABHHFGSDFHDI"
 
 print(lengthOfLongestSubstring(s))
