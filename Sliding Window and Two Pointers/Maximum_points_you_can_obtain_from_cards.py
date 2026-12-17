@@ -1,4 +1,4 @@
-def maxScore(self, cardPoints: list[int], k: int) -> int:
+def maxScore(cardPoints: list[int], k: int) -> int:
         n = len(cardPoints)
         left_sum = 0
         right_sum = 0
@@ -15,3 +15,8 @@ def maxScore(self, cardPoints: list[int], k: int) -> int:
             max_point = max(max_point, left_sum + right_sum)
             right_index -= 1
         return max_point
+
+cards = [1, 2, 3, 4, 5, 6, 1]
+k = 2
+
+print(maxScore(cards, k))
