@@ -11,6 +11,9 @@ def fruitIntoBaskets(nums):
             my_dict[nums[left]] -= 1
             if my_dict[nums[left]] == 0:
                 del my_dict[nums[left]]
-            max_length = max(max_length, right - left + 1)
+            left += 1
+        max_length = max(max_length, right - left + 1)
+        right += 1
     return max_length
 
+print(fruitIntoBaskets(nums))
