@@ -16,7 +16,7 @@ def maxScore(cardPoints: list[int], k: int) -> int:
             right_index -= 1
         return max_point
 
-cards = [1, 2, 3, 4, 5, 6, 1, 2]
+cards = [1, 2, 3, 4, 5, 5, 6, 1, 2]
 k = 3
 
 
