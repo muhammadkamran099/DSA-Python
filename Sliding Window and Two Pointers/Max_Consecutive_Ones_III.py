@@ -15,6 +15,6 @@ def longestOnes(nums: list[int], k: int) -> int:
         maxi = max(maxi, right - left + 1)
         right += 1
     return maxi
-nums = [1, 1, 0, 0, 0, 1, 1, 0, 1, 1, 1, 0]
+nums = [1, 1, 0, 0, 0, 1, 1, 0, 1, 1, 1, 0, 1]
 k = 2
 print(longestOnes(nums, 2))
